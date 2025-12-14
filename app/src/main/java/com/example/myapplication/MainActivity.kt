@@ -13,9 +13,15 @@ class MainActivity : AppCompatActivity() {
 
         val textView = findViewById<TextView>(R.id.tvText)
         val button = findViewById<Button>(R.id.btnShowText)
+        val secondButton = findViewById<Button>(R.id.btnSecond)
 
         button.setOnClickListener {
             textView.text = "Hello World!"
         }
+
+        secondButton.setOnClickListener {
+            textView.text = "Paspaustas antras mygtukas"
+        }
     }
+
 }
